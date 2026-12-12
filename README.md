@@ -1,4 +1,4 @@
-```
+
 # 🤖 Agentic Resume Analyzer &amp; Evaluator
 
 An automated, 2-step candidate evaluation platform powered by **Google Gemini 2.5 Flash**, **Pydantic (v2)**, and **Streamlit**. Built entirely in Python with zero frontend boilerplate, this application parses unstructured `.pdf` and `.docx` resumes, extracts candidate data into strict JSON schemas, and evaluates alignment against job descriptions in seconds.
@@ -42,7 +42,7 @@ resume-evaluator/
 
 ```
 
----
+
 
 ## 🚀 Local Quickstart
 
